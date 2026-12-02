@@ -4,7 +4,7 @@
 
 **[LinkedIn](https://linkedin.com/in/k-n-thushaar-rangan-4668352300)** &nbsp;|&nbsp; **[thushaarrangan@gmail.com](mailto:thushaarrangan@gmail.com)** &nbsp;|&nbsp; open to full-time &amp; freelance
 
-**59,562 downloads** &nbsp;|&nbsp; **3 mods shipped on Nexus** &nbsp;|&nbsp; **5 deployments live in production**
+**60,000+ downloads** &nbsp;|&nbsp; **3 mods shipped on Nexus** &nbsp;|&nbsp; **6 deployments live**
 
 </div>
 
@@ -18,7 +18,7 @@ Full-stack and applied-AI engineer building finance and ERP systems for Indian b
 <tr><td width="100%">
 
 ### `01` &nbsp; [Cyberbane](https://github.com/tfthushaar/CyberBane)
-**59,562 downloads** | [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35847) | v2.9.0 | expansions: [MADMAX](https://github.com/tfthushaar/CyberBane-MADMAX), [Corpo](https://github.com/tfthushaar/CyberBane-CORPOCUNT)
+**60,000+ downloads** | [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/35847) | v2.9.2 | expansions: [MADMAX](https://github.com/tfthushaar/CyberBane-MADMAX), [Corpo](https://github.com/tfthushaar/CyberBane-CORPOCUNT)
 
 A reputation system that grew into a faction simulation, then into a platform other mods build on. Reputation travels on witnesses and each district makes up its own mind about you, so killing everyone means nobody learns who did it, and whoever escapes returns as a named Rival with a rank, the scars from how you hurt them and bodyguards of their own. Every gang holds turf earning it money daily, so you can back a side, set two gangs on each other with a lie, or buy your way out, and anyone you walk up to answers in the game's own voices, with V's replies cut from the shipped story audio. Rivals you spare twice can be recruited into a crew you arm, train and name, who guard your building, run jobs, and go to war for a district that then flies your colours and pays you a daily tax. 4.8 MB of Redscript across 196 files, two game versions from one download, and a versioned API that add-ons compile against instead of its internals, guarded so they degrade to nothing against a missing or older base. Two expansions now ship on it: MADMAX, which takes the game to the Badlands with four Nomad Nations, convoy raids and a code to keep, and Corpo, which turns five corporations into institutions that keep a file on what you cost them and hire you accordingly, each richer with the other installed.
 
@@ -28,7 +28,7 @@ Redscript, RED4ext / Codeware, PowerShell
 <tr><td>
 
 ### `02` &nbsp; Vera ERP, *major contributor*
-**live in production** | [veraenterprises.in](https://veraenterprises.in) | *source private*
+**three companies in production** | veraenterprises.in | *source private*
 
 A multi-company ERP running three legal entities off one database, every record company-scoped behind a switcher. Built as a custom Frappe app extending ERPNext and HRMS without touching core, with the Frappe desk sealed off so staff only ever meet the React SPA: hiring and a candidate pipeline, leave and expense approvals, live attendance from Jibble, a CRM pipeline with stage approvals, and a quotation studio that turns site measurements into a priced document. A local Ollama model runs the assistant, insights and Tally enrichment, so nothing leaves the box. Self-hosted on bare metal behind nginx, gunicorn and a Cloudflare tunnel.
 
@@ -66,7 +66,17 @@ TypeScript, Next.js, Drizzle, SQLite
 </td></tr>
 <tr><td>
 
-### `06` &nbsp; [Calibrated Autonomy for Financial Reconciliation](https://github.com/tfthushaar/CAPSTONE)
+### `06` &nbsp; [Metakai Trainer](https://github.com/tfthushaar/Metakai-Trainer)
+[coach console](https://metakai-coach.vercel.app) | [member app](https://metakai-train.vercel.app)
+
+Coaching software a gym runs under its own brand. A gym registers with its name, colours and logo, sends one link or prints a QR for the front desk, and members land in an app wearing the gym's identity with nothing to install; each trainer gets their own link, so whoever joins through it is theirs. The coach console ranks who needs attention today, the members who have gone quiet, missed sessions, stopped logging or drifted from their goal, each with an AI brief of their last few weeks beside the weight, macro and session charts, and workouts built from 876 exercises appear in the member's app on the day they are scheduled.
+
+TypeScript, React Native (Expo), React, Supabase, PostgreSQL
+
+</td></tr>
+<tr><td>
+
+### `07` &nbsp; [Calibrated Autonomy for Financial Reconciliation](https://github.com/tfthushaar/CAPSTONE)
 [research paper](https://github.com/tfthushaar/CAPSTONE/blob/main/PAPER.md) | [results](https://github.com/tfthushaar/CAPSTONE/blob/main/docs/RESULTS.md)
 
 Research into where a language model earns its place when the ground truth is arithmetic. A deterministic resolver settles everything arithmetic can at 20,513 tx/sec and the model sees only the residual. On phrasing neither reader was tuned for, the best keyword rule I could write asserts a fee the text explicitly denies in 38.3% of judgements, against 0.2% for the model. 619 tests, and every figure reproduces without an API key.
@@ -76,7 +86,7 @@ Python, TypeScript, Docker, pytest
 </td></tr>
 <tr><td>
 
-### `07` &nbsp; [Biodiversity Monitoring](https://github.com/tfthushaar/biodiversity), *team project*
+### `08` &nbsp; [Biodiversity Monitoring](https://github.com/tfthushaar/biodiversity), *team project*
 [live dashboard](https://biodiversity-ecru.vercel.app) | [API docs](https://biodiversity-4xvo.onrender.com/docs)
 
 Tracks invasive species across six national parks on three continents, identifying them from photos and mapping where they concentrate against 31 peer-reviewed papers, each claim carrying a verbatim quote. Deliberately narrow where it counts: GBIF contributes only preserved specimens that trace back to a collection, and the two statistical questions refuse to answer until the data clears stated minimums.
@@ -86,7 +96,7 @@ Python, FastAPI, PostGIS, GraphQL, React
 </td></tr>
 <tr><td>
 
-### `08` &nbsp; [Hotswap](https://github.com/tfthushaar/HotSwap)
+### `09` &nbsp; [Hotswap](https://github.com/tfthushaar/HotSwap)
 [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/37634) | v1.2.1
 
 Five complete builds for V, swapped from the inventory in one click, covering cyberware, quickhacks, weapons, mods, perks and attributes. A switch replays a respec in the right order and puts V back intact if any piece fails to go on. Ask a slot for suggestions and it assembles five archetypes out of the gear you actually own, spending limited cyberware capacity where it counts and taking the silenced pistol over the louder one for a stealth build. One source tree ships to two game versions through a build step that rewrites it into the older layout.
@@ -96,22 +106,12 @@ Redscript, RED4ext / Codeware, PowerShell
 </td></tr>
 <tr><td>
 
-### `09` &nbsp; [Iconic Arms](https://github.com/tfthushaar/Mantis-Blades-Byakko)
+### `10` &nbsp; [Iconic Arms](https://github.com/tfthushaar/Mantis-Blades-Byakko)
 [Nexus Mods](https://www.nexusmods.com/cyberpunk2077/mods/36332) | v1.8.1 | [demo video](https://youtu.be/HXAbBZSZKQc)
 
 Sixteen iconic melee weapons' real stats, selectable per cyberarm across Mantis Blades and Gorilla Arms. Each profile is read out of the game's own records when you equip the arm rather than hardcoded, with a hand-written fallback and a diagnostic key that tells you which of the two you are looking at, and the iconic's actual ability is lifted off the hidden mod the game fits to it instead of being reimplemented. Several effects track live state: Scalpel while a Sandevistan runs, Jinchu-Maru and Cocktail Stick under Optical Camo, the Byakko's burst on a kill, Sihil's window on a dash. Every speed effect is clamped under the animation ceiling so the light-attack chain keeps alternating arms.
 
 Redscript, PowerShell
-
-</td></tr>
-<tr><td>
-
-### `10` &nbsp; [Metakai](https://github.com/tfthushaar/metakai)
-[Android v1.5.0](https://github.com/tfthushaar/metakai/releases/latest) | [web &amp; iOS](https://tfthushaar.github.io/metakai/app/)
-
-A fitness and nutrition app with no account and no ads. Type "2 rotis, 1 katori dal and 150g paneer" and get itemised macros, 876 exercises back a logger with PR detection, and your goal date is forecast from trend weight instead of daily noise. Works offline, syncs with a watch, ships for Android, web and iOS.
-
-TypeScript, Kotlin, Python
 
 </td></tr>
 </table>
@@ -130,10 +130,18 @@ Python, TypeScript, C++, Kotlin, Redscript, SQL
 </td>
 </tr>
 <tr>
+<td><code>FRONTEND &amp; MOBILE</code></td>
+<td>
+
+React, Next.js, React Native (Expo), Capacitor, Tailwind
+
+</td>
+</tr>
+<tr>
 <td><code>BACKEND &amp; DATA</code></td>
 <td>
 
-FastAPI, Next.js, ERPNext / Frappe, PostgreSQL, MariaDB, Redis, SQLAlchemy, nginx
+FastAPI, ERPNext / Frappe, PostgreSQL, Supabase, MariaDB, Redis, SQLAlchemy, GraphQL, nginx
 
 </td>
 </tr>
@@ -141,7 +149,7 @@ FastAPI, Next.js, ERPNext / Frappe, PostgreSQL, MariaDB, Redis, SQLAlchemy, ngin
 <td><code>ML</code></td>
 <td>
 
-PyTorch, NumPy, pandas, scikit-learn, Ollama
+PyTorch, NumPy, pandas, scikit-learn, Ollama, Hugging Face Transformers
 
 </td>
 </tr>
@@ -155,7 +163,7 @@ Docker, GitHub Actions, AWS, Vercel, Cloudflare, Linux
 </tr>
 </table>
 
-Also used: React, Tailwind, GraphQL, PostGIS, Supabase, Terraform, Ansible, Jenkins, Flask, Streamlit.
+Also used: PostGIS, Three.js, Streamlit, Jupyter, Flask, Terraform, Ansible, Jenkins.
 
 ---
 
